@@ -23,6 +23,8 @@ The library has no runtime dependencies. React and Vite belong to the separate e
 
 ## Reuse in another project
 
+**Customize the conversation content for your use case before deployment.** The included WSI+ inputs and responses are a worked example. Each application must create or update its input phrases and matching patterns, response strings, alternative responses, follow-ups, and fallbacks to match its own users and capabilities. See the [customization guide](docs/CUSTOMIZATION.md) for the WSI+ example, source locations, and validation steps. In v0.1 this requires a maintained source adaptation; the package does not load custom response packs at runtime.
+
 Install the versioned Git dependency with lifecycle scripts enabled:
 
 ```sh
@@ -60,6 +62,7 @@ Existing strings remain unchanged, including WSI+ identity, customer defaults, U
 
 ## Content, tests, and provenance
 
+- [Customize for your application](docs/CUSTOMIZATION.md): author inputs, responses, alternatives, follow-ups, and fallbacks using WSI+ as the reference.
 - [Conversation content inventory](docs/CONVERSATION-CONTENT.md): exact strings, input examples, recognition patterns, templates, and source locations.
 - [Zero test plan](docs/TEST-PLAN.md) and [validation report](docs/VALIDATION.md).
 - [Inherited documentation](docs/inherited/README.md): original WSI Plus plans, acceptance matrix, historical reports, and response inventories.
