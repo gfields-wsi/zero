@@ -4,6 +4,10 @@ The engine is synchronous and deterministic for a given input, customer/run arra
 
 `examples/chat/adapter.ts` is a reference integration, separate from the package's public engine API. It validates customer selection, isolates memory, clears all conversational memory on customer switching, and provides reset. It returns effects without executing them.
 
+## Adapt the conversation content
+
+The bundled WSI+ use case is a reference example. Before using Zero for a different application, create or update application-specific inputs and matching rules, responses and alternative wording, follow-ups, clarification, and fallbacks. Review branding, UI instructions, privacy claims, and tool capabilities as well. Follow the [customization guide](CUSTOMIZATION.md); v0.1 requires source-level adaptation rather than runtime response-pack injection. The lifecycle below describes the original WSI+ behavior and must also be reviewed for the target application.
+
 ## Match the WSI Plus lifecycle
 
 1. Call `converse` and retain returned memory under the active customer.

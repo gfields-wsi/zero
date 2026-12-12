@@ -2,6 +2,8 @@
 
 Generated from current source by `pnpm inventory`. Exact authored content is retained, including input examples, regular-expression recognition patterns, responses, follow-ups, named/positional placeholders, fallback/repair entries, and inline routing literals. No entries are filtered out as obsolete or unreachable.
 
+**WSI+ is the reference use case.** Applications adopting Zero must create or update their own input phrases and matching patterns, response strings, alternative responses, follow-ups, and fallbacks. See [Customize Zero for your application](CUSTOMIZATION.md). The inventory documents source content; editing this generated file does not change runtime behavior.
+
 The machine-readable [complete inventory](conversation-content.json) contains 52 assistant response entries, 86 prompt cards, 8 audit discussion templates, 11 report templates, and 2293 source literal/pattern entries. Literal entries include internal IDs, imports, matching fragments, and diagnostics as well as user-facing strings. Routing code remains authoritative for precedence and reachability.
 
 ## connection
