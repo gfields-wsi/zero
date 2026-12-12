@@ -44,6 +44,10 @@ These are authoring examples, not installed Zero behavior. Order lookup needs it
 
 These are source-level extension points, not a runtime configuration interface. v0.1 does not accept a custom response pack through `converse`. Do not mutate imported catalog globals in a host application. Maintain a reviewed application-specific source version, build it, and pin its version. Preserve IDs/order unless you deliberately update every dependent reference and matching rule.
 
+## Adapt the application UI separately
+
+The original WSI+ SEO Audit and Audit Report cards are limited reference presentations. Zero itself does not render these cards or arbitrary structured UI; the host owns rendering. For another use case, implement the appropriate components and connect them to application-specific actions/state. Conversation “prompt cards” are content records, not visual components. See [UI capabilities and extension](UI-CAPABILITIES.md).
+
 ## Verify the custom use case
 
 1. Write expected input, response/meaning, alternative-selection, action, and memory cases before changing behavior. Include multi-turn traces, negative/unsupported requests, corrections, fallbacks, and fresh sessions.

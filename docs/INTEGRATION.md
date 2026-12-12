@@ -19,6 +19,10 @@ The bundled WSI+ use case is a reference example. Before using Zero for a differ
 
 Hosts must supply valid selected customer IDs, unique customer IDs, and domains. `runs` must reflect actual status: running, complete, partial, failed, or stopped. Array order matters to latest-report selection. The engine does not inspect remote services or verify report availability.
 
+## Host-owned visual rendering
+
+Zero returns conversation/action data, not rendered cards. The original WSI+ UI provides two limited reference presentations: the SEO Audit Card and Audit Report Card. They are not bundled engine components, and Zero does not provide a generic structured-UI schema or renderer registry. The current example shows text and unexecuted action requests. Teams can add their own host components and extend the application action/view model. See [UI capabilities](UI-CAPABILITIES.md).
+
 ## Public API
 
 The package exports `converse`, `ConversationMemory`, `ConversationResult`, `AuditRun`, `RoutingCustomer`, `AuditIntent`, `parseAuditIntent`, `requestedAuditUrl`, `isAuditUrl`, `activeStage`, `stageProgress`, and `AUDIT_STAGES`. Keep imports at the package root; internal module paths are not supported exports. Use the original five arguments and optional memory; the recursion-depth parameter remains an implementation detail.
