@@ -135,6 +135,10 @@ A local selection sets `selectedSessionId`. “Start this session” then produc
 
 This is a proposed recovery flow to implement and test, not existing fitness behavior. Clear pending questions and visitor memory on start-over, completed visitor reset, configured idle timeout, and application restart. A new visitor saying “yes” must not confirm the previous visitor's request.
 
+### Adapt visual cards in the host
+
+WSI+ provides SEO Audit and Audit Report card presentations as limited UI examples. Zero does not bundle those renderers or generate arbitrary visual cards. A fitness kiosk would implement its own session selector, exercise display, and timer controls, mapping real host state and conversation actions to those components. A conversation prompt card is not a UI component. See [UI capabilities](../UI-CAPABILITIES.md). These fitness components are proposed examples; this document does not implement them.
+
 ## 5. Package for disconnected operation
 
 - Install the compiled application, compatible JavaScript runtime/browser, approved session catalog, exercise text/media, fonts, and icons locally. Use a local application server or desktop shell so startup does not depend on a remote website. Do not rely on an online page having been cached once.
