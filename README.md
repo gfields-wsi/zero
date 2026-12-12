@@ -60,6 +60,10 @@ See [reference adapter](https://github.com/gfields-wsi/zero/blob/v0.1.0/examples
 
 Existing strings remain unchanged, including WSI+ identity, customer defaults, UI instructions, and statements such as “I’m opening” a report. Hosts need the corresponding capabilities for those claims to be accurate. The example visibly labels action requests as unexecuted and performs no audits or report operations. PHP, PDF generation, analytics integrations, and the original application interface are excluded.
 
+## UI and visual cards
+
+Zero has limited structured-UI capabilities: its engine returns text, memory, and action requests; the host renders visual components. The original WSI+ use case demonstrates an **SEO Audit Card** and an **Audit Report Card**, not a general-purpose card system. Those renderers are not bundled in the Zero engine; the current chat example displays text and unexecuted action requests. Teams can extend the host with their own components and adapt action/data types as needed. See [UI capabilities and extension](docs/UI-CAPABILITIES.md).
+
 ## Content, tests, and provenance
 
 - [Customize for your application](docs/CUSTOMIZATION.md): author inputs, responses, alternatives, follow-ups, and fallbacks using WSI+ as the reference.
