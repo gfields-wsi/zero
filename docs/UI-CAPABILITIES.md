@@ -15,6 +15,12 @@ These are two states/presentations of the original [WSI+ AuditCard component](ht
 
 The WSI+ component and its styles were not bundled into Zero's engine. The current Zero chat example displays text and clearly labeled unexecuted action requests; it does not render the SEO Audit or Audit Report cards. The response inventory's “prompt cards” are authored conversation records, not visual UI cards.
 
+## Design reference for additional cards
+
+Teams extending their application with additional structured UI or visual cards should consult the [Google Material Design 3 Cards reference](https://m3.material.io/components/cards/overview) as a design resource. Use it when planning application-specific cards beyond the WSI+ SEO Audit and Audit Report examples.
+
+This is an optional design reference, not a built-in Zero renderer, dependency, or integration. The host application still implements the components, data bindings, states, accessibility, and action handlers. For an offline deployment, bundle the chosen implementation and its assets locally; the reference website is not a runtime requirement.
+
 ## What is supported and what must be added
 
 The current `reply`, `audit`, `stop`, and `report` results let a host decide whether to show text, update a task view, or operate on a report. There is no exported generic visual-card schema, renderer registry, dynamic form builder, or automatic layout generation. Zero does not generate new UI components from natural-language requests.
