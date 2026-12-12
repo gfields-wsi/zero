@@ -9,7 +9,7 @@ Use the [WSI+ input/response inventory](CONVERSATION-CONTENT.md) to see how an a
 | Content | What to customize |
 | --- | --- |
 | Input strings | Real questions and requests users will type, including synonyms, abbreviations, politeness, corrections, and common paraphrases. |
-| Recognition patterns | Matching rules for those inputs. Adding an `examples` string alone does not add recognition; update the corresponding patterns and any relevant routing rules. |
+| Recognition patterns | Authored `examples` are recognized through normalized exact matching. Update patterns to cover broader paraphrases and review routing rules for the intended action and context. |
 | Response strings | Answers using your product identity, domain vocabulary, actual capabilities, UI names, and supported actions. |
 | Alternative responses | Appropriate wording variants for the same intent. Define when each variant is selected and keep meaning, capability claims, and action/consent behavior consistent. |
 | Follow-ups and clarification | Contextual continuations, questions for missing information, corrections, and confirmation/decline behavior. |
