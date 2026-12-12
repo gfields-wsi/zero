@@ -63,6 +63,7 @@ Existing strings remain unchanged, including WSI+ identity, customer defaults, U
 ## Content, tests, and provenance
 
 - [Customize for your application](docs/CUSTOMIZATION.md): author inputs, responses, alternatives, follow-ups, and fallbacks using WSI+ as the reference.
+- [Offline fitness kiosk adaptation](docs/examples/OFFLINE-FITNESS-KIOSK.md): a worked example of moving from WSI+ to a different domain, including offline operation and proposed acceptance tests.
 - [Conversation content inventory](docs/CONVERSATION-CONTENT.md): exact strings, input examples, recognition patterns, templates, and source locations.
 - [Zero test plan](docs/TEST-PLAN.md) and [validation report](docs/VALIDATION.md).
 - [Inherited documentation](docs/inherited/README.md): original WSI Plus plans, acceptance matrix, historical reports, and response inventories.
