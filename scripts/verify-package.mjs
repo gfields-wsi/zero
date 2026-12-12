@@ -1,0 +1,22 @@
+import {execFileSync} from 'node:child_process';
+import {mkdtempSync,writeFileSync,readFileSync,realpathSync} from 'node:fs';
+import {resolve,join} from 'node:path';
+import {tmpdir} from 'node:os';
+const root=process.cwd();const base=realpathSync(mkdtempSync(join(tmpdir(),'zero-package-consumer-')));
+// Keep the consumer outside the source workspace so it cannot share dependencies or rewrite its lockfile.
+const pnpm=(args,cwd=root)=>execFileSync('pnpm',args,{cwd,encoding:'utf8',stdio:['ignore','pipe','pipe']});
+pnpm(['pack','--pack-destination',base]);
+const metadata=JSON.parse(readFileSync('package.json','utf8'));
+const filename=metadata.name.replace(/^@/,'').replaceAll('/','-')+'-'+metadata.version+'.tgz';
+const entries=execFileSync('tar',['-tzf',resolve(base,filename)],{encoding:'utf8'});
+if(entries.split('\n').some(f=>/^package\/(tests|examples|node_modules)\//.test(f)))throw Error('Development files leaked into package');
+writeFileSync(base+'/package.json',JSON.stringify({private:true,type:'module'}));
+pnpm(['add','--offline','--ignore-scripts',resolve(base,filename)],base);
+writeFileSync(base+'/verify.mjs',`import assert from 'node:assert/strict';import {converse,requestedAuditUrl} from '@wsi-ventures/zero';const r=converse('Hi','a',[{id:'a',domain:'example.com'}],[]);assert.equal(r.text,'Hi! What are we working on today?');assert.equal(requestedAuditUrl('Audit https://example.com/Case?q=X','example.com'),'https://example.com/Case?q=X');`);
+execFileSync(process.execPath,['verify.mjs'],{cwd:base,stdio:'inherit'});
+writeFileSync(base+'/consumer.ts',`import {converse,type ConversationResult,type ConversationMemory} from '@wsi-ventures/zero';const m:ConversationMemory={};const r:ConversationResult=converse('Hi','a',[{id:'a',domain:'example.com'}],[],m);console.log(r.text);`);
+execFileSync(resolve('node_modules/.bin/tsc'),['--strict','--skipLibCheck','--noEmit','--target','ES2022','--module','NodeNext','--moduleResolution','NodeNext',base+'/consumer.ts'],{stdio:'inherit'});
+writeFileSync(base+'/index.html','<div id="app"></div><script type="module" src="/main.js"></script>');
+writeFileSync(base+'/main.js',`import {converse} from '@wsi-ventures/zero';document.getElementById('app').textContent=converse('Hi','a',[{id:'a',domain:'example.com'}],[]).text;`);
+execFileSync(resolve('node_modules/.bin/vite'),['build','.'],{cwd:base,stdio:'inherit'});
+console.log('Packed package: Node execution, declarations, and independent Vite build passed.');
