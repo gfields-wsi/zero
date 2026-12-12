@@ -1,0 +1,61 @@
+{
+  "repository": "https://github.com/gfields-wsi/wsiplus",
+  "remoteCommit": "7b72f84ec741b188f699066c249f8af7b2cd68e6",
+  "selection": "Remote baseline overlaid with all local conversation dependency differences; only audit transport/store removed from library. Baseline fixtures preserve selected source verbatim.",
+  "files": [
+    {
+      "path": "src/conversation.ts",
+      "remoteSha256": "a842d27da5fc175228dc4cbf9a69b390570f6bb5e6909be760d615392a533409",
+      "selectedSha256": "a842d27da5fc175228dc4cbf9a69b390570f6bb5e6909be760d615392a533409",
+      "localDifference": false
+    },
+    {
+      "path": "src/languageInput.ts",
+      "remoteSha256": "53e217a13ebc8cbdacd4ab81a92940e785d7c022246f855d525b46f29e726164",
+      "selectedSha256": "53e217a13ebc8cbdacd4ab81a92940e785d7c022246f855d525b46f29e726164",
+      "localDifference": false
+    },
+    {
+      "path": "src/dialogue.ts",
+      "remoteSha256": "4e441ddcdbfd8ed70c50a61b8083c3c02b48be0870ee840f998ecd4333759911",
+      "selectedSha256": "4e441ddcdbfd8ed70c50a61b8083c3c02b48be0870ee840f998ecd4333759911",
+      "localDifference": false
+    },
+    {
+      "path": "src/auditTopic.ts",
+      "remoteSha256": "de37d9bf513592760945acb672c1261b2d2745515df8cadc32ca8286a08f5364",
+      "selectedSha256": "de37d9bf513592760945acb672c1261b2d2745515df8cadc32ca8286a08f5364",
+      "localDifference": false
+    },
+    {
+      "path": "src/promptLibrary.ts",
+      "remoteSha256": "bcfb84e8ff0798aabdedc1d24c0a5cf57a9dd158ce72d674bebf022e661b1401",
+      "selectedSha256": "bcfb84e8ff0798aabdedc1d24c0a5cf57a9dd158ce72d674bebf022e661b1401",
+      "localDifference": false
+    },
+    {
+      "path": "src/expandedSeo.ts",
+      "remoteSha256": "e4d2d6d8341d9d49006302e1174a66987bcf53701694b6d0f9ed576c0b8f09a6",
+      "selectedSha256": "e4d2d6d8341d9d49006302e1174a66987bcf53701694b6d0f9ed576c0b8f09a6",
+      "localDifference": false
+    },
+    {
+      "path": "src/assistantResponses.ts",
+      "remoteSha256": "78ee0f292072f13972a5e3137ca7fa67e992cf82d3f4cfaa901ee68e8cdfb609",
+      "selectedSha256": "78ee0f292072f13972a5e3137ca7fa67e992cf82d3f4cfaa901ee68e8cdfb609",
+      "localDifference": false
+    },
+    {
+      "path": "src/reportConversation.ts",
+      "remoteSha256": "96daf65ddca8de5472975d9f9f6dde72940013e009a587892ae05e2136b9292b",
+      "selectedSha256": "96daf65ddca8de5472975d9f9f6dde72940013e009a587892ae05e2136b9292b",
+      "localDifference": false
+    },
+    {
+      "path": "src/audit.ts",
+      "remoteSha256": "43d6ac3a143c6c2aa605f304b6578149449f8c0883b11f7643e9dbf20e04a9d0",
+      "selectedSha256": "43d6ac3a143c6c2aa605f304b6578149449f8c0883b11f7643e9dbf20e04a9d0",
+      "localDifference": false
+    }
+  ]
+}
