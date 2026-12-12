@@ -1,0 +1,46 @@
+{
+  "name": "@wsi-ventures/zero",
+  "version": "0.1.0",
+  "description": "WSI Ventures deterministic direct-response conversation engine",
+  "type": "module",
+  "private": true,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "docs"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gfields-wsi/zero.git"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node scripts/test.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "dev": "vite examples/chat --host 127.0.0.1",
+    "build:example": "vite build examples/chat --outDir ../../artifacts/chat",
+    "test:package": "node scripts/verify-package.mjs",
+    "prepare": "tsc -p tsconfig.json",
+    "inventory": "node scripts/inventory.mjs"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "vite": "6.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "@types/react": "19.3.1",
+    "@types/react-dom": "19.3.0"
+  },
+  "packageManager": "pnpm@11.25.0"
+}
