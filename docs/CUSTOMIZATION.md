@@ -4,6 +4,8 @@
 
 Use the [WSI+ input/response inventory](CONVERSATION-CONTENT.md) to see how an authored input relates to a response and contextual follow-up. Keep the original WSI+ examples and frozen baseline as a reference; put application-specific changes in your own maintained source version and release.
 
+For a complete cross-domain example, see [Adapting Zero: Offline Fitness Kiosk](examples/OFFLINE-FITNESS-KIOSK.md). It maps WSI+ concepts to a different domain and shows content changes, memory/actions, recovery conversations, offline packaging, and proposed tests. The fitness functionality is illustrative, not implemented.
+
 ## What each application must author
 
 | Content | What to customize |
